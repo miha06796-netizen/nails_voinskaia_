@@ -1,0 +1,2081 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#11100F">
+<meta name="description" content="Nails Voinskaia. Маникюр, педикюр, наращивание и фруктовый педикюр в Тараклии. Аккуратная работа и понятные цены. Запись в Direct.">
+<title>Nails Voinskaia | Маникюр и педикюр в Тараклии</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #11100F;
+  --bg2: #181614;
+  --panel: #201D1A;
+  --panel2: #28231F;
+  --gold: #C6A77A;
+  --gold-light: #E3CEAA;
+  --text: #F3EEE7;
+  --muted: #A49A8D;
+  --line: rgba(198,167,122,.19);
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Manrope', Arial, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+body, button, input, select, textarea {
+  font-family: var(--sans);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  color: inherit;
+}
+
+button, a, input, select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: var(--gold);
+  color: #15110C;
+}
+
+.container {
+  width: min(1120px, calc(100% - 64px));
+  margin-inline: auto;
+}
+
+.section {
+  padding: 105px 0;
+  position: relative;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 27px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.section-title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(42px, 6vw, 66px);
+  line-height: .98;
+  letter-spacing: -.8px;
+}
+
+.section-description {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+  font-weight: 300;
+}
+
+.gold {
+  color: var(--gold-light);
+}
+
+/* HEADER */
+
+.header {
+  position: absolute;
+  z-index: 20;
+  top: 0;
+  left: 0;
+  width: 100%;
+  border-bottom: 1px solid rgba(255,255,255,.07);
+}
+
+.header-inner {
+  min-height: 78px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-family: var(--serif);
+  font-size: 27px;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.nav a {
+  font-size: 10px;
+  color: #C6BDB2;
+  letter-spacing: 1px;
+  transition: color .25s;
+}
+
+.nav a:hover {
+  color: var(--gold-light);
+}
+
+.header-action {
+  border: 1px solid var(--line);
+  padding: 12px 19px;
+  color: var(--gold-light);
+  font-size: 10px;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+.header-action:hover {
+  background: var(--gold);
+  color: var(--bg);
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  min-height: 720px;
+  height: min(850px, 100svh);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 78% 46%, rgba(119,85,53,.19), transparent 40%),
+    radial-gradient(ellipse at 12% 80%, rgba(104,72,49,.10), transparent 36%),
+    linear-gradient(115deg, #11100F 25%, #1A1714 100%);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border: 1px solid rgba(198,167,122,.13);
+  border-radius: 50%;
+  right: -80px;
+  top: 50%;
+  transform: translateY(-50%);
+  box-shadow:
+    0 0 0 40px rgba(198,167,122,.025),
+    0 0 0 80px rgba(198,167,122,.018);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 70%;
+  top: 15%;
+  right: 15%;
+  background: linear-gradient(transparent, var(--line), transparent);
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 40px;
+  padding-top: 65px;
+}
+
+.hero-content {
+  max-width: 610px;
+}
+
+.hero-location {
+  margin-bottom: 27px;
+}
+
+.hero h1 {
+  font-family: var(--serif);
+  font-size: clamp(67px, 8.5vw, 112px);
+  line-height: .83;
+  font-weight: 400;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  display: block;
+  color: var(--gold-light);
+  font-style: italic;
+  padding-left: 38px;
+  margin-top: 12px;
+}
+
+.hero-subtitle {
+  max-width: 410px;
+  margin-top: 34px;
+  color: #B5AA9D;
+  font-size: 13px;
+  line-height: 2;
+  font-weight: 300;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 36px;
+}
+
+.btn {
+  min-height: 53px;
+  padding: 0 26px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: #17130F;
+}
+
+.btn-primary:hover {
+  background: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border-color: rgba(198,167,122,.38);
+  color: var(--gold-light);
+}
+
+.btn-outline:hover {
+  background: rgba(198,167,122,.1);
+}
+
+.hero-art {
+  position: relative;
+  min-height: 470px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.art-frame {
+  position: relative;
+  width: min(100%, 390px);
+  height: 440px;
+  border: 1px solid rgba(198,167,122,.34);
+  padding: 14px;
+  transform: rotate(2deg);
+}
+
+.art-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(197,154,109,.24), transparent 45%),
+    linear-gradient(150deg, #342920, #171411 65%, #30241D);
+}
+
+.art-inner::before {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 310px;
+  border: 1px solid rgba(227,206,170,.35);
+  border-radius: 110px 110px 15px 15px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%,-45%) rotate(-12deg);
+}
+
+.art-inner::after {
+  content: "";
+  position: absolute;
+  inset: 25px;
+  border: 1px solid rgba(227,206,170,.10);
+}
+
+.art-decoration {
+  position: absolute;
+  width: 115px;
+  height: 180px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%) rotate(26deg);
+  border-radius: 80px 80px 35px 35px;
+  background: linear-gradient(135deg, #C7A17B, #78543C 60%, #302019);
+  opacity: .85;
+  box-shadow: 0 25px 60px rgba(0,0,0,.4);
+}
+
+.art-decoration::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  left: 28px;
+  width: 60px;
+  height: 70px;
+  border-radius: 50% 50% 10px 10px;
+  border: 1px solid rgba(227,206,170,.55);
+  background: linear-gradient(145deg,#D5B493,#79573E);
+}
+
+.art-decoration::after {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 140px;
+  background: rgba(255,239,208,.5);
+  left: 57px;
+  top: 15px;
+  transform: rotate(20deg);
+}
+
+.art-caption {
+  position: absolute;
+  bottom: 34px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 27px;
+  color: var(--gold-light);
+}
+
+.art-number {
+  position: absolute;
+  right: -30px;
+  top: 30px;
+  writing-mode: vertical-rl;
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.hero-note {
+  position: absolute;
+  bottom: 32px;
+  right: 0;
+  color: #8E8174;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* MARQUEE */
+
+.marquee {
+  background: #211D19;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+  padding: 17px 0;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 32s linear infinite;
+}
+
+.marquee-item {
+  padding: 0 35px;
+  white-space: nowrap;
+  color: #C2AE91;
+  font-family: var(--serif);
+  font-size: 21px;
+  font-style: italic;
+}
+
+.marquee-item span {
+  color: #927554;
+  margin-left: 30px;
+}
+
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.about-visual {
+  min-height: 400px;
+  background:
+    radial-gradient(ellipse at 50% 40%, rgba(198,167,122,.19), transparent 55%),
+    linear-gradient(145deg,#28211B,#171513);
+  border: 1px solid var(--line);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.about-visual::before,
+.about-visual::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(198,167,122,.25);
+  border-radius: 50%;
+}
+
+.about-visual::before {
+  width: 270px;
+  height: 270px;
+}
+
+.about-visual::after {
+  width: 210px;
+  height: 210px;
+}
+
+.about-symbol {
+  font-family: var(--serif);
+  font-size: 110px;
+  font-style: italic;
+  color: var(--gold-light);
+  position: relative;
+  z-index: 2;
+}
+
+.about-small {
+  position: absolute;
+  bottom: 23px;
+  left: 25px;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.about-content .section-title {
+  margin: 24px 0;
+}
+
+.about-content > p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2.05;
+  font-weight: 300;
+}
+
+.about-points {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 23px;
+}
+
+.about-point {
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+}
+
+.about-point strong {
+  display: block;
+  font-family: var(--serif);
+  color: var(--gold-light);
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.about-point span {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  margin-top: 5px;
+  line-height: 1.6;
+}
+
+/* SERVICES */
+
+.services {
+  background: #171513;
+}
+
+.section-heading {
+  margin-bottom: 45px;
+}
+
+.section-heading .section-title {
+  margin-top: 20px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 16px;
+}
+
+.service-card {
+  min-height: 270px;
+  background: var(--panel);
+  border: 1px solid rgba(198,167,122,.13);
+  padding: 30px 25px;
+  position: relative;
+  overflow: hidden;
+  transition: .35s;
+}
+
+.service-card:hover {
+  border-color: rgba(198,167,122,.55);
+  transform: translateY(-5px);
+  background: #26211D;
+}
+
+.service-card::after {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border: 1px solid rgba(198,167,122,.12);
+  border-radius: 50%;
+  right: -50px;
+  bottom: -65px;
+}
+
+.service-icon {
+  color: var(--gold);
+  font-family: var(--serif);
+  font-size: 40px;
+  font-style: italic;
+}
+
+.service-card h3 {
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 500;
+  margin-top: 35px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+  margin-top: 10px;
+  max-width: 220px;
+}
+
+.service-index {
+  position: absolute;
+  right: 24px;
+  top: 28px;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #716354;
+}
+
+/* PRICE */
+
+.price-section {
+  background:
+    radial-gradient(ellipse at 90% 45%,rgba(139,101,66,.08),transparent 40%),
+    var(--bg);
+}
+
+.price-intro {
+  max-width: 500px;
+  margin-top: 20px;
+}
+
+.price-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  margin-top: 48px;
+  align-items: start;
+}
+
+.price-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 32px;
+  min-width: 0;
+}
+
+.price-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 23px;
+  border-bottom: 1px solid var(--line);
+}
+
+.price-card-header h3 {
+  font-family: var(--serif);
+  font-size: 35px;
+  font-weight: 400;
+}
+
+.price-card-header span {
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.price-list {
+  list-style: none;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 19px 0;
+  border-bottom: 1px solid rgba(255,255,255,.055);
+}
+
+.price-row:last-child {
+  border-bottom: 0;
+}
+
+.price-name {
+  color: #DDD4C9;
+  font-size: 11px;
+  line-height: 1.7;
+  font-weight: 400;
+  max-width: 75%;
+}
+
+.price-value {
+  color: var(--gold-light);
+  font-family: var(--serif);
+  font-size: 24px;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.price-value small {
+  font-family: var(--sans);
+  font-size: 9px;
+  color: var(--muted);
+  margin-left: 2px;
+}
+
+.price-note {
+  margin-top: 23px;
+  padding: 17px;
+  background: rgba(198,167,122,.07);
+  border-left: 2px solid var(--gold);
+  color: #AFA295;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+/* PEDICURE FEATURE */
+
+.feature {
+  background: linear-gradient(120deg,#241E19,#171513);
+  border-block: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.feature-art {
+  min-height: 350px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(ellipse at center,rgba(198,167,122,.18),transparent 60%),
+    #171310;
+}
+
+.feature-art::before {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(198,167,122,.28);
+  transform: rotate(45deg);
+}
+
+.feature-art::after {
+  content: "FRUIT";
+  position: absolute;
+  font-family: var(--serif);
+  font-size: clamp(70px,10vw,120px);
+  color: rgba(198,167,122,.16);
+  letter-spacing: 8px;
+}
+
+.feature-fruit {
+  position: relative;
+  z-index: 2;
+  font-size: 85px;
+  filter: saturate(.55);
+}
+
+.feature-content .section-title {
+  margin: 22px 0;
+}
+
+.feature-content p {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 2;
+}
+
+.feature-price {
+  font-family: var(--serif);
+  color: var(--gold-light);
+  font-size: 43px;
+  margin-top: 20px;
+}
+
+.feature-price small {
+  font-family: var(--sans);
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* BOOKING */
+
+.booking {
+  background: #141210;
+}
+
+.booking-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.booking-info .section-title {
+  margin: 22px 0;
+}
+
+.booking-info > p {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 2;
+}
+
+.booking-detail {
+  margin-top: 36px;
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+}
+
+.booking-detail span {
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.booking-detail strong {
+  display: block;
+  margin-top: 9px;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 27px;
+  color: var(--gold-light);
+}
+
+.booking-form {
+  padding: 34px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+
+.form-heading {
+  font-family: var(--serif);
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 27px;
+}
+
+.form-group {
+  margin-bottom: 19px;
+}
+
+.form-group label {
+  display: block;
+  color: #C7BBAE;
+  font-size: 10px;
+  letter-spacing: .7px;
+  margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  background: #171513;
+  border: 1px solid rgba(198,167,122,.18);
+  padding: 15px;
+  color: var(--text);
+  font-size: 12px;
+  border-radius: 0;
+  outline: none;
+  transition: border-color .25s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--gold);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #746B62;
+}
+
+.form-group select {
+  appearance: none;
+  cursor: pointer;
+  color-scheme: dark;
+}
+
+.form-group select option {
+  background: #201D1A;
+  color: white;
+}
+
+.form-group textarea {
+  min-height: 90px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.booking-form .btn {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.form-message {
+  display: none;
+  margin-top: 15px;
+  padding: 13px;
+  border: 1px solid var(--line);
+  color: var(--gold-light);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.form-message.visible {
+  display: block;
+}
+
+.form-hint {
+  color: #81776C;
+  font-size: 9px;
+  line-height: 1.8;
+  margin-top: 15px;
+  text-align: center;
+}
+
+/* FOOTER */
+
+.footer {
+  padding: 38px 0 30px;
+  background: #0D0C0B;
+  border-top: 1px solid var(--line);
+}
+
+.footer-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-description {
+  color: var(--muted);
+  font-size: 10px;
+  margin-top: 7px;
+}
+
+.footer-link {
+  color: var(--gold-light);
+  font-size: 11px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 6px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.06);
+  padding-top: 20px;
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #746B62;
+  font-size: 9px;
+}
+
+/* REVEAL ANIMATION */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .75s ease, transform .75s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* TABLET */
+
+@media(max-width: 850px) {
+  .container {
+    width: calc(100% - 44px);
+  }
+
+  .nav {
+    gap: 18px;
+  }
+
+  .hero {
+    min-height: 680px;
+  }
+
+  .hero-inner {
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: 76px;
+  }
+
+  .hero-art {
+    min-height: 390px;
+  }
+
+  .art-frame {
+    height: 360px;
+  }
+
+  .about-grid {
+    gap: 45px;
+  }
+
+  .feature-grid {
+    gap: 35px;
+  }
+
+  .booking-grid {
+    gap: 35px;
+  }
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+  html {
+    scroll-padding-top: 65px;
+  }
+
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .section {
+    padding: 76px 0;
+  }
+
+  .header {
+    position: absolute;
+  }
+
+  .header-inner {
+    min-height: 66px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .header-action {
+    padding: 10px 13px;
+    font-size: 9px;
+  }
+
+  .hero {
+    min-height: auto;
+    height: auto;
+    padding: 130px 0 75px;
+  }
+
+  .hero::before {
+    width: 340px;
+    height: 340px;
+    right: -190px;
+    top: 67%;
+  }
+
+  .hero::after {
+    display: none;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-top: 0;
+  }
+
+  .hero-location {
+    margin-bottom: 24px;
+  }
+
+  .hero h1 {
+    font-size: clamp(66px, 17vw, 88px);
+    line-height: .84;
+  }
+
+  .hero h1 span {
+    padding-left: 20px;
+  }
+
+  .hero-subtitle {
+    margin-top: 25px;
+    font-size: 12px;
+    max-width: 330px;
+  }
+
+  .hero-buttons {
+    margin-top: 26px;
+    gap: 10px;
+  }
+
+  .btn {
+    min-height: 50px;
+    padding: 0 17px;
+    font-size: 9px;
+  }
+
+  .hero-art {
+    min-height: 295px;
+    margin-top: 8px;
+  }
+
+  .art-frame {
+    width: 78%;
+    height: 275px;
+  }
+
+  .art-decoration {
+    transform: translate(-50%,-50%) rotate(26deg) scale(.75);
+  }
+
+  .art-number {
+    right: -19px;
+  }
+
+  .hero-note {
+    bottom: 2px;
+    right: 8px;
+    font-size: 8px;
+  }
+
+  .marquee {
+    padding: 13px 0;
+  }
+
+  .marquee-item {
+    font-size: 18px;
+    padding: 0 19px;
+  }
+
+  .section-title {
+    font-size: 49px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .about-visual {
+    min-height: 285px;
+  }
+
+  .about-symbol {
+    font-size: 90px;
+  }
+
+  .about-content .section-title {
+    margin: 20px 0;
+  }
+
+  .about-points {
+    gap: 18px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .service-card {
+    min-height: 225px;
+    padding: 22px 17px;
+  }
+
+  .service-card h3 {
+    font-size: 26px;
+    margin-top: 27px;
+  }
+
+  .service-card p {
+    font-size: 10px;
+  }
+
+  .service-index {
+    right: 14px;
+    top: 18px;
+  }
+
+  .price-layout {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 32px;
+  }
+
+  .price-card {
+    padding: 23px 19px;
+  }
+
+  .price-card-header h3 {
+    font-size: 31px;
+  }
+
+  .price-row {
+    padding: 17px 0;
+  }
+
+  .price-name {
+    font-size: 10px;
+    max-width: 72%;
+  }
+
+  .price-value {
+    font-size: 23px;
+  }
+
+  .price-note {
+    padding: 13px;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .feature-art {
+    min-height: 260px;
+  }
+
+  .feature-fruit {
+    font-size: 65px;
+  }
+
+  .feature-content .section-title {
+    font-size: 47px;
+  }
+
+  .booking-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .booking-info .section-title {
+    font-size: 51px;
+  }
+
+  .booking-form {
+    padding: 23px 17px;
+  }
+
+  .form-heading {
+    font-size: 29px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .footer-main {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media(max-width: 370px) {
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  .hero h1 {
+    font-size: 63px;
+  }
+
+  .hero-buttons .btn {
+    padding-inline: 12px;
+    font-size: 8px;
+  }
+
+  .section-title {
+    font-size: 44px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    min-height: 190px;
+  }
+
+  .price-card {
+    padding-inline: 15px;
+  }
+
+  .price-name {
+    max-width: 70%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="#" class="logo">Nails<span>.</span></a>
+
+    <nav class="nav">
+      <a href="#about">О мастере</a>
+      <a href="#services">Услуги</a>
+      <a href="#price">Прайс</a>
+      <a href="#booking">Запись</a>
+    </nav>
+
+    <a class="header-action"
+       href="https://www.instagram.com/nails_voinskaia_/"
+       target="_blank"
+       rel="noopener noreferrer">
+      INSTAGRAM ↗
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+  <div class="container hero-inner">
+
+    <div class="hero-content">
+      <div class="eyebrow hero-location">Тараклия · Молдова</div>
+
+      <h1>
+        Красота
+        <span>в деталях.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Маникюр и педикюр, в котором важна каждая деталь.
+        Аккуратная работа, эстетичный результат и покрытие,
+        которое приятно носить.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#booking" class="btn btn-primary">
+          Записаться <span>↗</span>
+        </a>
+        <a href="#price" class="btn btn-outline">
+          Смотреть прайс
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="art-frame">
+        <div class="art-inner">
+          <div class="art-decoration"></div>
+          <div class="art-caption">Beauty in details</div>
+        </div>
+      </div>
+      <div class="art-number">NAILS · VOINSKAIA</div>
+      <div class="hero-note">A little attention to every detail</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MARQUEE -->
+
+<div class="marquee">
+  <div class="marquee-track">
+    <div class="marquee-item">Маникюр <span>✦</span></div>
+    <div class="marquee-item">Педикюр <span>✦</span></div>
+    <div class="marquee-item">Наращивание <span>✦</span></div>
+    <div class="marquee-item">Эстетика деталей <span>✦</span></div>
+    <div class="marquee-item">Маникюр <span>✦</span></div>
+    <div class="marquee-item">Педикюр <span>✦</span></div>
+    <div class="marquee-item">Наращивание <span>✦</span></div>
+    <div class="marquee-item">Эстетика деталей <span>✦</span></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+  <div class="container about-grid">
+
+    <div class="about-visual reveal">
+      <div class="about-symbol">N.</div>
+      <div class="about-small">Nails Voinskaia · Taraclia</div>
+    </div>
+
+    <div class="about-content reveal">
+      <div class="eyebrow">О мастере</div>
+
+      <h2 class="section-title">
+        Эстетика,<br>
+        которая <span class="gold">ощущается.</span>
+      </h2>
+
+      <p>
+        Красивый маникюр начинается с внимания к деталям.
+        Важны аккуратная обработка, гармоничная форма
+        и покрытие, которое подходит именно вам.
+      </p>
+
+      <p style="margin-top:14px">
+        Здесь можно выбрать маникюр, наращивание или педикюр,
+        ознакомиться с ценами и оставить заявку на удобное время.
+      </p>
+
+      <div class="about-points">
+        <div class="about-point">
+          <strong>01</strong>
+          <span>Аккуратность и внимание к деталям</span>
+        </div>
+        <div class="about-point">
+          <strong>02</strong>
+          <span>Эстетичный и носибельный результат</span>
+        </div>
+        <div class="about-point">
+          <strong>03</strong>
+          <span>Понятный прайс в леях</span>
+        </div>
+        <div class="about-point">
+          <strong>04</strong>
+          <span>Индивидуальный выбор услуг</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="section services" id="services">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div class="eyebrow">Направления работы</div>
+      <h2 class="section-title">
+        Уход с <span class="gold">вниманием.</span>
+      </h2>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card reveal">
+        <span class="service-index">01 / NAILS</span>
+        <div class="service-icon">N.</div>
+        <h3>Маникюр</h3>
+        <p>Обработка, покрытие и аккуратный вид ногтей на каждый день.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <span class="service-index">02 / EXTENSION</span>
+        <div class="service-icon">E.</div>
+        <h3>Наращивание</h3>
+        <p>Создание желаемой длины и формы с покрытием.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <span class="service-index">03 / PEDICURE</span>
+        <div class="service-icon">P.</div>
+        <h3>Педикюр</h3>
+        <p>Уход за пальчиками и эстетичное покрытие.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <span class="service-index">04 / FRUIT</span>
+        <div class="service-icon">F.</div>
+        <h3>Фруктовый уход</h3>
+        <p>Фруктовый педикюр с обработкой стопы.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <span class="service-index">05 / DESIGN</span>
+        <div class="service-icon">D.</div>
+        <h3>Дизайн</h3>
+        <p>Френч, втирка, рисунки, стразы и дополнительные детали.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <span class="service-index">06 / CARE</span>
+        <div class="service-icon">C.</div>
+        <h3>Обновление</h3>
+        <p>Снятие старого покрытия и донаращивание отдельных ногтей.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+
+<section class="section price-section" id="price">
+  <div class="container">
+
+    <div class="reveal">
+      <div class="eyebrow">Стоимость услуг</div>
+      <h2 class="section-title">
+        Прозрачный <span class="gold">прайс.</span>
+      </h2>
+      <p class="section-description price-intro">
+        Все цены указаны в молдавских леях. Выбирайте
+        подходящую услугу и планируйте свой визит.
+      </p>
+    </div>
+
+    <div class="price-layout">
+
+      <!-- MANICURE -->
+
+      <div class="price-card reveal">
+        <div class="price-card-header">
+          <h3>Маникюр</h3>
+          <span>01 / NAILS</span>
+        </div>
+
+        <ul class="price-list">
+
+          <li class="price-row">
+            <span class="price-name">Маникюр с покрытием</span>
+            <span class="price-value">300<small>лей</small></span>
+          </li>
+
+          <li class="price-row">
+            <span class="price-name">Маникюр без покрытия</span>
+            <span class="price-value">200<small>лей</small></span>
+          </li>
+
+          <li class="price-row">
+            <span class="price-name">Наращивание</span>
+            <span class="price-value">350<small>лей</small></span>
+          </li>
+
+          <li class="price-row">
+            <span class="price-name">Донаращивание одного ногтя</span>
+            <span class="price-value">5<small>лей</small></span>
+          </li>
+
+          <li class="price-row">
+            <span class="price-name">Дизайн: рисунок, стразы и т.д. за 1 ноготь</span>
+            <span class="price-value">5<small>лей</small></span>
+          </li>
+
+          <li class="price-row">
+            <span class="price-name">Френч / втирка / покрытие цветником</span>
+            <span class="price-value">30<small>лей</small></span>
+          </li>
+
+          <li class="price-row">
+            <span class="price-name">Снятие (покрытие «до» не её)</span>
+            <span class="price-value">20<small>лей</small></span>
+          </li>
+
+        </ul>
+
+        <div class="price-note">
+          Дополнительные услуги рассчитываются согласно указанному прайсу.
+        </div>
+      </div>
+
+      <!-- PEDICURE -->
+
+      <div class="price-card reveal">
+        <div class="price-card-header">
+          <h3>Педикюр</h3>
+          <span>02 / CARE</span>
+        </div>
+
+        <ul class="price-list">
+
+          <li class="price-row">
+            <span class="price-name">Чистка пальчиков + покрытие</span>
+            <span class="price-value">300<small>лей</small></span>
+          </li>
+
+          <li class="price-row">
+            <span class="price-name">Фруктовый педикюр (обработка стопы без покрытия)</span>
+            <span class="price-value">350<small>лей</small></span>
+          </li>
+
+          <li class="price-row">
+            <span class="price-name">Фруктовый педикюр + чистка пальчиков + покрытие</span>
+            <span class="price-value">450<small>лей</small></span>
+          </li>
+
+        </ul>
+
+        <div class="price-note">
+          Фруктовый педикюр доступен как отдельная процедура и в комплексе с обработкой пальчиков и покрытием.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FRUIT PEDICURE -->
+
+<section class="section feature">
+  <div class="container feature-grid">
+
+    <div class="feature-art reveal">
+      <div class="feature-fruit">✳</div>
+    </div>
+
+    <div class="feature-content reveal">
+      <div class="eyebrow">Особое направление</div>
+
+      <h2 class="section-title">
+        Фруктовый<br>
+        <span class="gold">педикюр.</span>
+      </h2>
+
+      <p>
+        Уход за стопами с использованием фруктовой процедуры.
+        Можно выбрать обработку стопы без покрытия
+        или дополнить её чисткой пальчиков и покрытием.
+      </p>
+
+      <div class="feature-price">
+        350 <small>лей · без покрытия</small>
+      </div>
+
+      <div class="feature-price" style="font-size:34px;margin-top:5px">
+        450 <small>лей · комплекс</small>
+      </div>
+
+      <a href="#booking" class="btn btn-outline" style="margin-top:25px">
+        Выбрать процедуру ↗
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- BOOKING -->
+
+<section class="section booking" id="booking">
+  <div class="container booking-grid">
+
+    <div class="booking-info reveal">
+      <div class="eyebrow">Онлайн-запись</div>
+
+      <h2 class="section-title">
+        Ваше время<br>
+        для <span class="gold">себя.</span>
+      </h2>
+
+      <p>
+        Заполните небольшую форму. Сообщение автоматически
+        сформируется из ваших ответов. Затем вы сможете
+        скопировать его и перейти в Instagram Direct.
+      </p>
+
+      <div class="booking-detail">
+        <span>Город</span>
+        <strong>Тараклия, Молдова</strong>
+      </div>
+
+      <div class="booking-detail">
+        <span>Связь и запись</span>
+        <strong>@nails_voinskaia_</strong>
+      </div>
+
+      <div class="booking-detail">
+        <span>Способ записи</span>
+        <strong>Instagram Direct ↗</strong>
+      </div>
+    </div>
+
+    <form class="booking-form reveal" id="bookingForm" novalidate>
+
+      <h3 class="form-heading">Оставить заявку</h3>
+
+      <div class="form-group">
+        <label for="clientName">Ваше имя *</label>
+        <input
+          id="clientName"
+          name="name"
+          type="text"
+          placeholder="Как к вам обращаться?"
+          autocomplete="name"
+          maxlength="60"
+          required>
+      </div>
+
+      <div class="form-group">
+        <label for="service">Выберите услугу *</label>
+        <select id="service" name="service" required>
+          <option value="">Выберите процедуру</option>
+          <option>Маникюр с покрытием — 300 лей</option>
+          <option>Маникюр без покрытия — 200 лей</option>
+          <option>Наращивание — 350 лей</option>
+          <option>Донаращивание одного ногтя — 5 лей</option>
+          <option>Дизайн — 5 лей за ноготь</option>
+          <option>Френч / втирка / покрытие цветником — 30 лей</option>
+          <option>Снятие — 20 лей</option>
+          <option>Чистка пальчиков + покрытие — 300 лей</option>
+          <option>Фруктовый педикюр без покрытия — 350 лей</option>
+          <option>Фруктовый педикюр + чистка пальчиков + покрытие — 450 лей</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="visitDate">Желаемая дата *</label>
+          <input
+            id="visitDate"
+            name="date"
+            type="date"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="visitTime">Желаемое время</label>
+          <input
+            id="visitTime"
+            name="time"
+            type="time">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="comment">Пожелания и детали</label>
+        <textarea
+          id="comment"
+          name="comment"
+          maxlength="500"
+          placeholder="Например, желаемая длина, дизайн или дополнительные пожелания..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary">
+        Сформировать заявку <span>↗</span>
+      </button>
+
+      <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+
+      <div class="form-hint">
+        * Обязательные поля. Отправка заявки осуществляется через Instagram Direct.
+        Выбранная дата и время являются пожеланием, а не подтверждённой записью.
+      </div>
+
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+  <div class="container">
+
+    <div class="footer-main">
+      <div>
+        <a href="#" class="logo">Nails<span>.</span></a>
+        <p class="footer-description">
+          Аккуратность. Эстетика. Внимание к деталям.
+        </p>
+      </div>
+
+      <a
+        class="footer-link"
+        href="https://www.instagram.com/nails_voinskaia_/"
+        target="_blank"
+        rel="noopener noreferrer">
+        INSTAGRAM @NAILS_VOINSKAIA_ ↗
+      </a>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Nails Voinskaia</span>
+      <span>Тараклия · Молдова</span>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+/* CURRENT YEAR */
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+/* REVEAL ANIMATIONS */
+
+const revealElements = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        obs.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.12,
+    rootMargin: "0px 0px -30px 0px"
+  });
+
+  revealElements.forEach(element => observer.observe(element));
+} else {
+  revealElements.forEach(element => element.classList.add("visible"));
+}
+
+/* BOOKING FORM */
+
+const form = document.getElementById("bookingForm");
+const messageBox = document.getElementById("formMessage");
+const dateInput = document.getElementById("visitDate");
+
+const instagramURL = "https://www.instagram.com/nails_voinskaia_/";
+
+/* Disable dates in the past */
+
+const today = new Date();
+const localToday = new Date(
+  today.getTime() - today.getTimezoneOffset() * 60000
+).toISOString().split("T")[0];
+
+dateInput.min = localToday;
+
+/* Escape user text */
+
+function cleanText(value) {
+  return value.trim().replace(/\s+/g, " ");
+}
+
+/* Date formatting */
+
+function formatDate(value) {
+  const parts = value.split("-");
+  return `${parts[2]}.${parts[1]}.${parts[0]}`;
+}
+
+/* Clipboard with fallback */
+
+async function copyBooking(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    await navigator.clipboard.writeText(text);
+    return true;
+  }
+
+  const temporary = document.createElement("textarea");
+  temporary.value = text;
+  temporary.style.position = "fixed";
+  temporary.style.left = "-9999px";
+  temporary.style.top = "0";
+
+  document.body.appendChild(temporary);
+  temporary.focus();
+  temporary.select();
+
+  let success = false;
+
+  try {
+    success = document.execCommand("copy");
+  } catch (error) {
+    success = false;
+  }
+
+  temporary.remove();
+
+  if (!success) {
+    throw new Error("Не удалось скопировать сообщение");
+  }
+
+  return true;
+}
+
+/* Generate fresh message from form values */
+
+function createBookingMessage() {
+  const name = cleanText(
+    document.getElementById("clientName").value
+  );
+
+  const service =
+    document.getElementById("service").value;
+
+  const date =
+    document.getElementById("visitDate").value;
+
+  const time =
+    document.getElementById("visitTime").value;
+
+  const comment =
+    cleanText(document.getElementById("comment").value);
+
+  return [
+    "Здравствуйте! Хочу записаться на процедуру.",
+    "",
+    `Имя: ${name}`,
+    `Услуга: ${service}`,
+    `Желаемая дата: ${formatDate(date)}`,
+    `Желаемое время: ${time || "По договорённости"}`,
+    comment ? `Пожелания: ${comment}` : "",
+    "",
+    "Город: Тараклия"
+  ].filter(Boolean).join("\n");
+}
+
+/* Submit */
+
+form.addEventListener("submit", async function(event) {
+  event.preventDefault();
+
+  messageBox.classList.remove("visible");
+  messageBox.textContent = "";
+
+  const nameInput = document.getElementById("clientName");
+  const serviceInput = document.getElementById("service");
+  const dateField = document.getElementById("visitDate");
+
+  if (!cleanText(nameInput.value)) {
+    nameInput.focus();
+    messageBox.textContent = "Пожалуйста, укажите ваше имя.";
+    messageBox.classList.add("visible");
+    return;
+  }
+
+  if (!serviceInput.value) {
+    serviceInput.focus();
+    messageBox.textContent = "Пожалуйста, выберите услугу.";
+    messageBox.classList.add("visible");
+    return;
+  }
+
+  if (!dateField.value) {
+    dateField.focus();
+    messageBox.textContent = "Пожалуйста, выберите желаемую дату.";
+    messageBox.classList.add("visible");
+    return;
+  }
+
+  if (dateField.value < localToday) {
+    dateField.focus();
+    messageBox.textContent = "Нельзя выбрать дату в прошлом.";
+    messageBox.classList.add("visible");
+    return;
+  }
+
+  const submitButton = form.querySelector("button[type='submit']");
+  submitButton.disabled = true;
+  submitButton.style.opacity = ".65";
+
+  try {
+    /* Build message at the moment of clicking */
+
+    const bookingMessage = createBookingMessage();
+
+    await copyBooking(bookingMessage);
+
+    messageBox.textContent =
+      "✓ Заявка скопирована! Сейчас откроется Instagram. Вставьте сообщение в Direct мастеру.";
+
+    messageBox.classList.add("visible");
+
+    /* Open Instagram */
+
+    const instagramWindow = window.open(
+      instagramURL,
+      "_blank",
+      "noopener,noreferrer"
+    );
+
+    /* If the browser blocked the new tab, offer a direct link */
+
+    if (!instagramWindow) {
+      messageBox.innerHTML =
+        "✓ Заявка скопирована. " +
+        '<a href="' + instagramURL + '" target="_blank" rel="noopener noreferrer" style="color:#E3CEAA;text-decoration:underline">Открыть Instagram Direct ↗</a>' +
+        "<br>Вставьте скопированное сообщение в переписку.";
+    }
+
+  } catch (error) {
+    /* Manual copy fallback if automatic copying is unavailable */
+
+    messageBox.textContent =
+      "Браузер не разрешил автоматическое копирование. Выделите текст ниже и скопируйте его вручную.";
+
+    const manualText = document.createElement("textarea");
+    manualText.readOnly = true;
+    manualText.value = createBookingMessage();
+    manualText.style.cssText =
+      "width:100%;min-height:150px;margin-top:12px;padding:12px;background:#171513;color:#F3EEE7;border:1px solid #C6A77A;font-size:12px;line-height:1.7;";
+
+    messageBox.appendChild(document.createElement("br"));
+    messageBox.appendChild(manualText);
+    manualText.focus();
+    manualText.select();
+
+    messageBox.classList.add("visible");
+  } finally {
+    submitButton.disabled = false;
+    submitButton.style.opacity = "1";
+  }
+});
+
+/* Smooth navigation */
+
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener("click", function(event) {
+    const target = document.querySelector(this.getAttribute("href"));
+
+    if (target) {
+      event.preventDefault();
+      target.scrollIntoView({
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+          ? "auto"
+          : "smooth",
+        block: "start"
+      });
+    }
+  });
+});
+</script>
+
+</body>
+</html>
